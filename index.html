@@ -4,9 +4,9 @@
   <meta name="google-site-verification" content="TUhvjIt23HgR8JnpR2QNjN572fkIWYZP_LZdCovPRng" />
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plenara — desktop AI hub for Windows, macOS and Linux</title>
+<title>Plenara: all your AIs in one app for Windows, macOS and Linux</title>
 <meta name="description" content="Plenara is a desktop AI hub for Windows, macOS and Linux that connects your existing AI tools in one app, with optional encrypted Google Drive sync.">
-<link rel="canonical" href="https://darealkin.github.io/">
+<link rel="canonical" href="https://plenara-development-team.github.io/">
 <style>
 :root{--bg:#0f1115;--card:#171a21;--fg:#e6e8ee;--muted:#a0a6b4;--accent:#7aa2ff;--line:#262b36}
 @media (prefers-color-scheme: light){:root{--bg:#f7f8fb;--card:#ffffff;--fg:#1b1e27;--muted:#555c6b;--accent:#2f5fe0;--line:#e2e5ec}}
@@ -32,33 +32,57 @@ code{background:var(--card);padding:1px 5px;border-radius:4px;font-size:.92em}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
 .card h3{margin:0 0 6px;font-size:1.05rem}.card p{margin:0;color:var(--muted)}
+.shot{margin:18px 0 0}.shot img,.shot video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
+.shot figcaption{color:var(--muted);font-size:14px;margin-top:6px}
+.small{color:var(--muted);font-size:14px}
 .links{list-style:none;padding:0}.links li{margin:6px 0}
 </style>
 </head>
 <body>
-<header><nav><a class="brand" href="/">Plenara</a><a href="/" class="cur">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="https://github.com/darealKin/plenara-AI/releases/latest">Download</a></nav></header>
+<header><nav><a class="brand" href="/">Plenara</a><a href="/" class="cur">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/app/">Try in browser</a><a href="https://github.com/plenara-development-team/plenara-AI/releases/latest">Download</a></nav></header>
 <main>
 <section class="hero">
-<h1>Plenara</h1>
-<p class="lead">Plenara is a desktop AI hub for Windows, macOS and Linux. It brings the AI tools you already use together in one app, and can optionally sync your settings with encrypted Google Drive sync.</p>
+<h1>All your AIs in one app</h1>
+<p class="lead">Plenara is a free desktop AI hub for Windows, macOS and Linux. Use Claude, ChatGPT, Gemini, Grok and more side by side, on the plans you already have.</p>
 <div class="btns">
-<a class="btn primary" href="https://github.com/darealKin/plenara-AI/releases/latest">Download on GitHub Releases</a>
-<a class="btn" href="https://github.com/darealKin/plenara-AI">GitHub repository</a>
+<a class="btn primary" href="/app/">Try in browser</a>
+<a class="btn" href="https://github.com/plenara-development-team/plenara-AI/releases/latest">Download for Windows</a>
+<a class="btn" href="https://github.com/plenara-development-team/plenara-AI/releases/tag/v1.71.0">Mac and Linux</a>
 </div>
+<p class="small">The browser version needs nothing installed. It works with your own API keys or the local models on your computer, not with your ChatGPT or Claude plan. For your plans, get the desktop app. Mac and Linux are on an older version (1.71.0) for now.</p>
+<figure class="shot">
+<video controls muted loop playsinline preload="none" poster="/media/compare.png" width="1280" height="800" aria-label="Short video of Plenara: comparing three AIs, merging their answers, and the Tasks page"><source src="/media/plenara.mp4" type="video/mp4"></video>
+<figcaption>Ask three AIs at once, then let one of them merge the best answer. Shown with sample answers, in the next version.</figcaption>
+</figure>
 </section>
 <section>
 <h2>What Plenara does</h2>
 <div class="cards">
-<div class="card"><h3>One app for your AI tools</h3><p>Connect your existing AI accounts and tools and chat with them from a single desktop app.</p></div>
-<div class="card"><h3>Stays on your computer</h3><p>Your chats and settings are stored locally. Plenara has no telemetry, analytics or advertising.</p></div>
-<div class="card"><h3>Optional Google Drive sync</h3><p>Sign in with Google to keep an encrypted copy of your settings in your own Google Drive. This is optional and off until you turn it on.</p></div>
+<div class="card"><h3>One app for your AI tools</h3><p>Connect the AI accounts and tools you already have and chat with them from one place.</p></div>
+<div class="card"><h3>Compare answers</h3><p>Send one question to several AIs, see the answers side by side and keep the best one.</p></div>
+<div class="card"><h3>Know your limits</h3><p>See how much of your Claude and ChatGPT plan is used and when it resets. Out of messages? Carry on in another AI.</p></div>
+<div class="card"><h3>Stays on your computer</h3><p>Your chats and settings are stored on your computer. Plenara has no telemetry, analytics or advertising.</p></div>
+<div class="card"><h3>Google Drive sync</h3><p>Pick a sync password to keep an encrypted copy of your chats and settings in your own Google Drive. Plenara can't read it.</p></div>
+<div class="card"><h3>Computer use, if you want it</h3><p>Let an AI see your screen and use the mouse. It is off until you turn it on in a chat, it asks first, and one key stops it.</p></div>
 </div>
+</section>
+<section>
+<h2>Coming in the next version</h2>
+<figure class="shot"><img src="/media/tasks.png" width="1280" height="800" loading="lazy" alt="The Tasks page: two running tasks with their live step, answers to look at, and a saved task"><figcaption>Tasks: see what every AI is doing right now, answer its questions, and stop it from one place.</figcaption></figure>
+<figure class="shot"><img src="/media/home.png" width="1280" height="800" loading="lazy" alt="The Home page with usage bars and when each limit runs out"><figcaption>Will I run out? Plenara tells you when, and offers another AI before you do.</figcaption></figure>
+<ul>
+<li><strong>Best answer:</strong> one AI merges the others' answers and shows where they disagree.</li>
+<li><strong>Share a chat</strong> as a link or a file, with keys and passwords hidden first.</li>
+<li><strong>Move over</strong> with your old ChatGPT and Claude chats.</li>
+<li><strong>Faster computer use:</strong> several steps in one go.</li>
+</ul>
 </section>
 <section>
 <h2>Links</h2>
 <ul class="links">
-<li><a href="https://github.com/darealKin/plenara-AI/releases/latest">Download the latest release</a></li>
-<li><a href="https://github.com/darealKin/plenara-AI">Source and releases on GitHub</a></li>
+<li><a href="https://github.com/plenara-development-team/plenara-AI/releases/latest">Download the latest release</a></li>
+<li><a href="https://github.com/plenara-development-team/plenara-AI">Source and releases on GitHub</a></li>
+<li><a href="/app/">Plenara in your browser</a></li>
 <li><a href="/privacy.html">Privacy Notice</a></li>
 <li><a href="/terms.html">Terms of Service</a></li>
 <li>Support: <a href="mailto:official.plenara.app@gmail.com">official.plenara.app@gmail.com</a></li>
